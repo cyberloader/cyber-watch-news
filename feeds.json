@@ -1,0 +1,385 @@
+{
+ "cn": [
+  [
+   "NCSC (UK)",
+   "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+   2
+  ],
+  [
+   "UKAuthority",
+   "https://www.ukauthority.com/rss",
+   2
+  ],
+  [
+   "PublicTechnology",
+   "https://www.publictechnology.net/feed/",
+   2
+  ],
+  [
+   "Local government cyber (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=(council%20OR%20%22local%20authority%22%20OR%20%22local%20government%22%20OR%20%22borough%20council%22)%20(cyber%20OR%20ransomware%20OR%20%22data%20breach%22%20OR%20hackers%20OR%20%22cyber%20incident%22%20OR%20%22cyber%20security%20incident%22)",
+   2
+  ],
+  [
+   "Public sector incidents (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=(councils%20OR%20NHS%20OR%20%22fire%20service%22%20OR%20police%20OR%20schools%20OR%20university)%20(%22cyber%20incident%22%20OR%20%22cyber%20attack%22%20OR%20%22cyber%20security%20incident%22%20OR%20%22no%20data%20breach%22%20OR%20%22systems%20offline%22%20OR%20%22disconnected%20from%20the%20internet%22)",
+   2
+  ],
+  [
+   "NCSC advice and incidents (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=%22National%20Cyber%20Security%20Centre%22%20councils%20OR%20%22local%20authorities%22%20OR%20%22public%20sector%22%20incident%20OR%20vulnerability",
+   2
+  ],
+  [
+   "Telecoms and ISP incidents (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=(Vodafone%20OR%20%22Virgin%20Media%22%20OR%20%22BT%20Group%22%20OR%20%22BT%20Business%22%20OR%20%22EE%20network%22)%20(outage%20OR%20cyber%20OR%20hack%20OR%20breach%20OR%20vulnerability%20OR%20%22data%20leak%22%20OR%20scam)",
+   1
+  ],
+  [
+   "Meraki and RingCentral (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=(Meraki%20OR%20RingCentral)%20(outage%20OR%20vulnerability%20OR%20breach%20OR%20cyber%20OR%20security)",
+   1
+  ],
+  [
+   "BBC England (cyber stories)",
+   "https://feeds.bbci.co.uk/news/england/rss.xml",
+   2,
+   "cyber|hack|ransomware|data breach|breach|malware|phishing|NCSC|vulnerab|outage|systems? (down|offline)|disconnected|security incident"
+  ],
+  [
+   "BBC London (cyber stories)",
+   "https://feeds.bbci.co.uk/news/england/london/rss.xml",
+   2,
+   "cyber|hack|ransomware|data breach|breach|malware|phishing|NCSC|vulnerab|outage|systems? (down|offline)|disconnected|security incident"
+  ],
+  [
+   "BBC UK (cyber stories)",
+   "https://feeds.bbci.co.uk/news/uk/rss.xml",
+   2,
+   "cyber|hack|ransomware|data breach|breach|malware|phishing|NCSC|vulnerab|outage|systems? (down|offline)|disconnected|security incident"
+  ],
+  [
+   "Computer Weekly security",
+   "https://www.computerweekly.com/rss/IT-security.xml",
+   1
+  ],
+  [
+   "The Register security",
+   "https://www.theregister.com/security/headlines.atom",
+   1
+  ],
+  [
+   "BleepingComputer",
+   "https://www.bleepingcomputer.com/feed/",
+   0
+  ],
+  [
+   "The Record",
+   "https://therecord.media/feed",
+   0
+  ],
+  [
+   "Krebs on Security",
+   "https://krebsonsecurity.com/feed/",
+   0
+  ],
+  [
+   "The Hacker News",
+   "https://thehackernews.com/feeds/posts/default?max-results=40",
+   0
+  ],
+  [
+   "SecurityWeek",
+   "https://www.securityweek.com/feed/",
+   0
+  ],
+  [
+   "Help Net Security",
+   "https://www.helpnetsecurity.com/feed/",
+   0
+  ],
+  [
+   "Infosecurity Magazine",
+   "https://www.infosecurity-magazine.com/rss/news/",
+   0
+  ],
+  [
+   "Dark Reading",
+   "https://www.darkreading.com/rss.xml",
+   0
+  ],
+  [
+   "CISA advisories",
+   "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+   0
+  ],
+  [
+   "Our suppliers: incidents (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=(Ivanti%20OR%20Oleeo%20OR%20Unit4%20OR%20Granicus%20OR%20Pay360%20OR%20iTrent%20OR%20%22Access%20Group%22)%20(outage%20OR%20breach%20OR%20cyber%20OR%20vulnerability%20OR%20incident)",
+   0
+  ],
+  [
+   "Ivanti Cloud status incidents",
+   "https://status.ivanticloud.com/history.rss",
+   0
+  ],
+  [
+   "Cisco security advisories (incl. Meraki)",
+   "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
+   0
+  ],
+  [
+   "Microsoft Security blog",
+   "https://www.microsoft.com/en-us/security/blog/feed/",
+   0
+  ]
+ ],
+ "tn": [
+  [
+   "BBC Technology",
+   "https://feeds.bbci.co.uk/news/technology/rss.xml",
+   1
+  ],
+  [
+   "UKAuthority",
+   "https://www.ukauthority.com/rss",
+   2
+  ],
+  [
+   "PublicTechnology",
+   "https://www.publictechnology.net/feed/",
+   2
+  ],
+  [
+   "Local government technology (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=(council%20OR%20%22local%20government%22%20OR%20%22local%20authority%22)%20(digital%20OR%20technology%20OR%20AI%20OR%20%22IT%20system%22)",
+   2
+  ],
+  [
+   "Our suppliers: news (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=Ivanti%20OR%20Oleeo%20OR%20Unit4%20OR%20Granicus%20OR%20Pay360%20OR%20iTrent%20OR%20%22Access%20Group%22",
+   0
+  ],
+  [
+   "Telecoms and broadband (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=(Vodafone%20OR%20%22Virgin%20Media%22%20OR%20%22BT%20Group%22%20OR%20%22BT%20Business%22%20OR%20%22EE%20network%22)%20(broadband%20OR%205G%20OR%20%22full%20fibre%22%20OR%20network%20OR%20WiFi%20OR%20VoIP%20OR%20%22business%20broadband%22)",
+   1
+  ],
+  [
+   "Meraki and RingCentral (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=(Meraki%20OR%20RingCentral)%20(network%20OR%20VoIP%20OR%20WiFi%20OR%20cloud%20OR%20launch%20OR%20update)",
+   1
+  ],
+  [
+   "Computer Weekly",
+   "https://www.computerweekly.com/rss/Latest-IT-news.xml",
+   1
+  ],
+  [
+   "The Register",
+   "https://www.theregister.com/headlines.atom",
+   1
+  ],
+  [
+   "The Guardian technology",
+   "https://www.theguardian.com/uk/technology/rss",
+   1
+  ],
+  [
+   "Ars Technica",
+   "https://feeds.arstechnica.com/arstechnica/index",
+   0
+  ],
+  [
+   "Help Net Security",
+   "https://www.helpnetsecurity.com/feed/",
+   0
+  ],
+  [
+   "The Hacker News",
+   "https://thehackernews.com/feeds/posts/default?max-results=40",
+   0
+  ],
+  [
+   "SecurityWeek",
+   "https://www.securityweek.com/feed/",
+   0
+  ],
+  [
+   "Infosecurity Magazine",
+   "https://www.infosecurity-magazine.com/rss/news/",
+   0
+  ],
+  [
+   "The Verge",
+   "https://www.theverge.com/rss/index.xml",
+   0
+  ],
+  [
+   "TechCrunch",
+   "https://techcrunch.com/feed/",
+   0
+  ],
+  [
+   "Wired",
+   "https://www.wired.com/feed/rss",
+   0
+  ],
+  [
+   "AWS What's New",
+   "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+   0
+  ],
+  [
+   "Google Workspace Updates",
+   "https://workspaceupdates.googleblog.com/atom.xml",
+   0
+  ],
+  [
+   "Microsoft 365 blog",
+   "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
+   0
+  ]
+ ],
+ "rn": [
+  [
+   "UK business cyber attacks (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=UK%20business%20cyber%20attack",
+   2
+  ],
+  [
+   "Travelodge (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=Travelodge%20cyber%20incident",
+   2
+  ],
+  [
+   "Premier Inn (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=Premier%20Inn%20data%20breach",
+   2
+  ],
+  [
+   "Lakeland (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=Lakeland%20cyber%20attack",
+   2
+  ],
+  [
+   "Yotpo breach (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=Yotpo%20data%20breach",
+   2
+  ],
+  [
+   "The Range, Homebase and Wilko (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=CDS%20Superstores%20The%20Range%20Homebase%20Wilko%20cyber",
+   2
+  ],
+  [
+   "Named UK companies (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=Co-op%20OR%20Harrods%20OR%20%22JD%20Sports%22%20OR%20%22Jaguar%20Land%20Rover%22%20cyber%20attack",
+   2
+  ],
+  [
+   "Hospitality and travel (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=(hotel%20OR%20hotels%20OR%20restaurant%20OR%20airline%20OR%20airport%20OR%20holiday%20OR%20%22travel%20firm%22%20OR%20%22leisure%22)%20UK%20(%22cyber%20attack%22%20OR%20%22cyber%20incident%22%20OR%20%22data%20breach%22%20OR%20%22booking%20system%22%20OR%20hackers)",
+   2
+  ],
+  [
+   "Manufacturing, finance and services (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=UK%20manufacturer%20OR%20%22law%20firm%22%20OR%20insurer%20cyber%20attack",
+   2
+  ],
+  [
+   "Ransomware attacks on UK companies (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=UK%20company%20ransomware%20attack",
+   2
+  ],
+  [
+   "ICO breach reports and fines (Bing News)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=ICO%20data%20breach%20fine",
+   2
+  ],
+  [
+   "BBC Business (cyber)",
+   "https://feeds.bbci.co.uk/news/business/rss.xml",
+   2,
+   "^(?=[\\s\\S]*(cyber|hack|ransomware|data breach|breach|malware|phishing|stolen data|data leak|systems? (down|offline)|booking system|security incident|unauthori[sz]ed access))"
+  ],
+  [
+   "BBC Technology (cyber)",
+   "https://feeds.bbci.co.uk/news/technology/rss.xml",
+   2,
+   "^(?=[\\s\\S]*(cyber|hack|ransomware|data breach|breach|malware|phishing|stolen data|data leak|systems? (down|offline)|booking system|security incident|unauthori[sz]ed access))"
+  ],
+  [
+   "The Guardian business (cyber)",
+   "https://www.theguardian.com/uk/business/rss",
+   2,
+   "^(?=[\\s\\S]*(cyber|hack|ransomware|data breach|breach|malware|phishing|stolen data|data leak|systems? (down|offline)|booking system|security incident|unauthori[sz]ed access))"
+  ],
+  [
+   "The Guardian retail (cyber)",
+   "https://www.theguardian.com/business/retail/rss",
+   2,
+   "^(?=[\\s\\S]*(cyber|hack|ransomware|data breach|breach|malware|phishing|stolen data|data leak|systems? (down|offline)|booking system|security incident|unauthori[sz]ed access))"
+  ],
+  [
+   "The Guardian data and computer security",
+   "https://www.theguardian.com/technology/data-computer-security/rss",
+   2,
+   "^(?=[\\s\\S]*(cyber|hack|ransomware|data breach|breach|malware|phishing|stolen data|data leak|systems? (down|offline)|booking system|security incident|unauthori[sz]ed access))"
+  ],
+  [
+   "Retail Gazette (cyber)",
+   "https://www.retailgazette.co.uk/feed/",
+   2,
+   "^(?=[\\s\\S]*(cyber|hack|ransomware|data breach|breach|malware|phishing|stolen data|data leak|systems? (down|offline)|booking system|security incident|unauthori[sz]ed access))"
+  ],
+  [
+   "NCSC (UK) (incidents)",
+   "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+   2,
+   "incident|attack|breach|ransomware"
+  ],
+  [
+   "Computer Weekly security (UK)",
+   "https://www.computerweekly.com/rss/IT-security.xml",
+   2,
+   "^(?=[\\s\\S]*(cyber|hack|ransomware|data breach|breach|malware|phishing|stolen data|data leak|systems? (down|offline)|booking system|security incident|unauthori[sz]ed access))"
+  ],
+  [
+   "Infosecurity Magazine (UK)",
+   "https://www.infosecurity-magazine.com/rss/news/",
+   1,
+   "^(?=[\\s\\S]*(cyber|hack|ransomware|data breach|breach|malware|phishing|stolen data|data leak|systems? (down|offline)|booking system|security incident|unauthori[sz]ed access))(?=[\\s\\S]*(\\buk\\b|u\\.k\\.|britain|british|england|scotland|wales|northern ireland|london|manchester|birmingham|\\bplc\\b|\\bltd\\b|£|\\bico\\b|\\bncsc\\b))"
+  ],
+  [
+   "The Register security (UK)",
+   "https://www.theregister.com/security/headlines.atom",
+   1,
+   "^(?=[\\s\\S]*(cyber|hack|ransomware|data breach|breach|malware|phishing|stolen data|data leak|systems? (down|offline)|booking system|security incident|unauthori[sz]ed access))(?=[\\s\\S]*(\\buk\\b|u\\.k\\.|britain|british|england|scotland|wales|northern ireland|london|manchester|birmingham|\\bplc\\b|\\bltd\\b|£|\\bico\\b|\\bncsc\\b))"
+  ],
+  [
+   "BleepingComputer (UK)",
+   "https://www.bleepingcomputer.com/feed/",
+   1,
+   "^(?=[\\s\\S]*(cyber|hack|ransomware|data breach|breach|malware|phishing|stolen data|data leak|systems? (down|offline)|booking system|security incident|unauthori[sz]ed access))(?=[\\s\\S]*(\\buk\\b|u\\.k\\.|britain|british|england|scotland|wales|northern ireland|london|manchester|birmingham|\\bplc\\b|\\bltd\\b|£|\\bico\\b|\\bncsc\\b))"
+  ],
+  [
+   "The Record (UK)",
+   "https://therecord.media/feed",
+   1,
+   "^(?=[\\s\\S]*(cyber|hack|ransomware|data breach|breach|malware|phishing|stolen data|data leak|systems? (down|offline)|booking system|security incident|unauthori[sz]ed access))(?=[\\s\\S]*(\\buk\\b|u\\.k\\.|britain|british|england|scotland|wales|northern ireland|london|manchester|birmingham|\\bplc\\b|\\bltd\\b|£|\\bico\\b|\\bncsc\\b))"
+  ],
+  [
+   "SecurityWeek (UK)",
+   "https://www.securityweek.com/feed/",
+   1,
+   "^(?=[\\s\\S]*(cyber|hack|ransomware|data breach|breach|malware|phishing|stolen data|data leak|systems? (down|offline)|booking system|security incident|unauthori[sz]ed access))(?=[\\s\\S]*(\\buk\\b|u\\.k\\.|britain|british|england|scotland|wales|northern ireland|london|manchester|birmingham|\\bplc\\b|\\bltd\\b|£|\\bico\\b|\\bncsc\\b))"
+  ],
+  [
+   "Help Net Security (UK)",
+   "https://www.helpnetsecurity.com/feed/",
+   1,
+   "^(?=[\\s\\S]*(cyber|hack|ransomware|data breach|breach|malware|phishing|stolen data|data leak|systems? (down|offline)|booking system|security incident|unauthori[sz]ed access))(?=[\\s\\S]*(\\buk\\b|u\\.k\\.|britain|british|england|scotland|wales|northern ireland|london|manchester|birmingham|\\bplc\\b|\\bltd\\b|£|\\bico\\b|\\bncsc\\b))"
+  ]
+ ]
+}
