@@ -108,7 +108,7 @@ async function pool(list, n) {
 
 mkdirSync(new URL('./data/', import.meta.url), { recursive: true });
 const generated = new Date().toISOString();
-for (const k of Object.keys(feeds)) {
+for (const k of ["cn", "tn", "rn"].filter(x => feeds[x])) {
   const res = await pool(feeds[k], 6);
   const good = res.filter((r) => r.ok).length;
   console.log(k + ': ' + good + '/' + res.length + ' feeds ok');
