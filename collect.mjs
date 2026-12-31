@@ -66,9 +66,11 @@ async function get(url) {
 
 async function one([name, url, uks, kw]) {
   try {
-    const items = parseFeed(await get(url));
+    const body = await get(url);
+    const items = parseFeed(body);
     const re = kw ? new RegExp(kw, 'i') : null;
     const kept = items.filter((i) => i.title && /^https?:\/\//.test(i.link) && (!re || re.test(i.title + ' ' + i.desc)));
+    if (!kept.length) console.log('  empty: ' + name + ' | parsed ' + items.length + ' items, kept 0 | reply started: ' + body.slice(0, 160).replace(/\s+/g, ' '));
     return { name, ok: true, uks, items: kept };
   } catch (e) {
     return { name, ok: false, uks, err: String(e && e.message ? e.message : e).slice(0, 120), items: [] };
