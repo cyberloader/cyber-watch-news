@@ -37,7 +37,7 @@
   ],
   [
    "Meraki and RingCentral (Bing News)",
-   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=(Meraki%20OR%20RingCentral)%20(outage%20OR%20vulnerability%20OR%20breach%20OR%20cyber%20OR%20security)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=(%22Cisco%20Meraki%22%20OR%20RingCentral)%20(outage%20OR%20vulnerability%20OR%20breach%20OR%20cyber%20OR%20security)",
    1
   ],
   [
@@ -116,7 +116,8 @@
   [
    "Our suppliers: incidents (Bing News)",
    "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=(Ivanti%20OR%20Oleeo%20OR%20Unit4%20OR%20Granicus%20OR%20Pay360%20OR%20iTrent%20OR%20%22Access%20Group%22)%20(outage%20OR%20breach%20OR%20cyber%20OR%20vulnerability%20OR%20incident)",
-   0
+   0,
+   "ivanti|oleeo|unit4|granicus|pay360|itrent|access group"
   ],
   [
    "Ivanti Cloud status incidents",
@@ -158,7 +159,8 @@
   [
    "Our suppliers: news (Bing News)",
    "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=Ivanti%20OR%20Oleeo%20OR%20Unit4%20OR%20Granicus%20OR%20Pay360%20OR%20iTrent%20OR%20%22Access%20Group%22",
-   0
+   0,
+   "ivanti|oleeo|unit4|granicus|pay360|itrent|access group"
   ],
   [
    "Telecoms and broadband (Bing News)",
@@ -167,7 +169,7 @@
   ],
   [
    "Meraki and RingCentral (Bing News)",
-   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=(Meraki%20OR%20RingCentral)%20(network%20OR%20VoIP%20OR%20WiFi%20OR%20cloud%20OR%20launch%20OR%20update)",
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=(%22Cisco%20Meraki%22%20OR%20RingCentral)%20(network%20OR%20VoIP%20OR%20WiFi%20OR%20cloud%20OR%20launch%20OR%20update)",
    1
   ],
   [
@@ -274,8 +276,9 @@
   ],
   [
    "Named UK companies (Bing News)",
-   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=Co-op%20OR%20Harrods%20OR%20%22JD%20Sports%22%20OR%20%22Jaguar%20Land%20Rover%22%20cyber%20attack",
-   2
+   "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=(%22Co-op%22%20OR%20Harrods%20OR%20%22JD%20Sports%22%20OR%20%22Jaguar%20Land%20Rover%22%20OR%20%22Marks%20and%20Spencer%22%20OR%20Barbour%20OR%20Boots)%20(%22cyber%20attack%22%20OR%20%22data%20breach%22%20OR%20hackers%20OR%20ransomware)%20UK",
+   2,
+   "^(?![\\s\\S]*(Norway|Surat|India|Bank of))(?=[\\s\\S]*(cyber|hack|breach|ransomware))"
   ],
   [
    "Hospitality and travel (Bing News)",
@@ -285,7 +288,8 @@
   [
    "Manufacturing, finance and services (Bing News)",
    "https://www.bing.com/news/search?format=rss&setmkt=en-GB&q=UK%20manufacturer%20OR%20%22law%20firm%22%20OR%20insurer%20cyber%20attack",
-   2
+   2,
+   "^(?=[\\s\\S]*(cyber|hack|ransomware|data breach|breach|malware|phishing|stolen data|data leak|systems? (down|offline)|booking system|security incident|unauthori[sz]ed access))(?=[\\s\\S]*(\\buk\\b|u\\.k\\.|britain|british|england|scotland|wales|northern ireland|london|manchester|birmingham|\\bplc\\b|\\bltd\\b|£|\\bico\\b|\\bncsc\\b))"
   ],
   [
    "Ransomware attacks on UK companies (Bing News)",
@@ -380,6 +384,423 @@
    "https://www.helpnetsecurity.com/feed/",
    1,
    "^(?=[\\s\\S]*(cyber|hack|ransomware|data breach|breach|malware|phishing|stolen data|data leak|systems? (down|offline)|booking system|security incident|unauthori[sz]ed access))(?=[\\s\\S]*(\\buk\\b|u\\.k\\.|britain|british|england|scotland|wales|northern ireland|london|manchester|birmingham|\\bplc\\b|\\bltd\\b|£|\\bico\\b|\\bncsc\\b))"
+  ]
+ ],
+ "outages": [
+  [
+   "GitHub",
+   "https://www.githubstatus.com",
+   "sp"
+  ],
+  [
+   "Cloudflare",
+   "https://www.cloudflarestatus.com",
+   "sp"
+  ],
+  [
+   "Atlassian (Jira, Confluence)",
+   "https://status.atlassian.com",
+   "sp"
+  ],
+  [
+   "Zoom",
+   "https://status.zoom.us",
+   "sp"
+  ],
+  [
+   "Datadog",
+   "https://status.datadoghq.com",
+   "sp"
+  ],
+  [
+   "Twilio",
+   "https://status.twilio.com",
+   "sp"
+  ],
+  [
+   "PagerDuty",
+   "https://status.pagerduty.com",
+   "sp"
+  ],
+  [
+   "Fastly",
+   "https://www.fastlystatus.com",
+   "sp"
+  ],
+  [
+   "Duo",
+   "https://status.duo.com",
+   "sp"
+  ],
+  [
+   "Bitwarden",
+   "https://status.bitwarden.com",
+   "sp"
+  ],
+  [
+   "Claude",
+   "https://status.claude.com",
+   "sp"
+  ],
+  [
+   "Dropbox",
+   "https://status.dropbox.com",
+   "sp"
+  ],
+  [
+   "Slack",
+   "https://slack-status.com",
+   "slack"
+  ],
+  [
+   "Google Cloud",
+   "https://status.cloud.google.com",
+   "gcp"
+  ],
+  [
+   "Allpay",
+   "https://service-status.allpay.net/posts/dashboard",
+   "link"
+  ],
+  [
+   "Virgin Media (broadband, London)",
+   "https://www.virginmedia.com/help/service-status",
+   "link"
+  ],
+  [
+   "Vodafone UK (mobile, VoIP)",
+   "https://www.vodafone.co.uk/network/status-checker",
+   "link"
+  ],
+  [
+   "Cisco Meraki",
+   "https://status.meraki.net",
+   "link"
+  ],
+  [
+   "BT / EE WiFi (managed service)",
+   "https://ee.co.uk/help/status-checker",
+   "link"
+  ],
+  [
+   "RingCentral (UK VoIP)",
+   "https://status.ringcentral.com",
+   "link"
+  ],
+  [
+   "uniFLOW Online",
+   "https://status.uniflowonline.com/",
+   "link"
+  ],
+  [
+   "Ivanti Cloud",
+   "https://status.ivanticloud.com",
+   "sp"
+  ],
+  [
+   "Ivanti Cloud (StatusGator)",
+   "https://statusgator.com/services/ivanti-cloud",
+   "link"
+  ],
+  [
+   "MHR iTrent (our ESS portal)",
+   "https://ce0757li.webitrent.com/ce0757li_ess/ess/dist/#/main/home/dashboard",
+   "link"
+  ],
+  [
+   "Unit4 (support and status)",
+   "https://www.unit4.com/about-us/services/support",
+   "link"
+  ],
+  [
+   "Oleeo (recruitment ATS)",
+   "https://community.oleeo.com/product-updates",
+   "link"
+  ],
+  [
+   "Pay360 / Capita (Access PaySuite)",
+   "https://paysuite.theaccessgroup-status.com/",
+   "link"
+  ],
+  [
+   "Access Synergy (ERP)",
+   "https://erp.theaccessgroup-status.com/",
+   "link"
+  ],
+  [
+   "Granicus",
+   "https://status.granicus.com",
+   "sp"
+  ]
+ ],
+ "eol": [
+  [
+   "windows",
+   "Microsoft"
+  ],
+  [
+   "windows-server",
+   "Microsoft"
+  ],
+  [
+   "office",
+   "Microsoft"
+  ],
+  [
+   "msexchange",
+   "Microsoft"
+  ],
+  [
+   "mssqlserver",
+   "Microsoft"
+  ],
+  [
+   "sharepoint",
+   "Microsoft"
+  ],
+  [
+   "dotnet",
+   "Microsoft"
+  ],
+  [
+   "dotnetfx",
+   "Microsoft"
+  ],
+  [
+   "powershell",
+   "Microsoft"
+  ],
+  [
+   "windows-powershell",
+   "Microsoft"
+  ],
+  [
+   "visual-studio",
+   "Microsoft"
+  ],
+  [
+   "azure-devops-server",
+   "Microsoft"
+  ],
+  [
+   "macos",
+   "Operating systems and virtualisation"
+  ],
+  [
+   "ios",
+   "Operating systems and virtualisation"
+  ],
+  [
+   "android",
+   "Operating systems and virtualisation"
+  ],
+  [
+   "ubuntu",
+   "Operating systems and virtualisation"
+  ],
+  [
+   "debian",
+   "Operating systems and virtualisation"
+  ],
+  [
+   "rhel",
+   "Operating systems and virtualisation"
+  ],
+  [
+   "amazon-linux",
+   "Operating systems and virtualisation"
+  ],
+  [
+   "esxi",
+   "Operating systems and virtualisation"
+  ],
+  [
+   "vcenter",
+   "Operating systems and virtualisation"
+  ],
+  [
+   "citrix-vad",
+   "Operating systems and virtualisation"
+  ],
+  [
+   "horizon",
+   "Operating systems and virtualisation"
+  ],
+  [
+   "proxmox-ve",
+   "Operating systems and virtualisation"
+  ],
+  [
+   "fortios",
+   "Network, security and backup"
+  ],
+  [
+   "cisco-ios-xe",
+   "Network, security and backup"
+  ],
+  [
+   "panos",
+   "Network, security and backup"
+  ],
+  [
+   "big-ip",
+   "Network, security and backup"
+  ],
+  [
+   "pangp",
+   "Network, security and backup"
+  ],
+  [
+   "veeam-backup-and-replication",
+   "Network, security and backup"
+  ],
+  [
+   "openssl",
+   "Network, security and backup"
+  ],
+  [
+   "openvpn",
+   "Network, security and backup"
+  ],
+  [
+   "chrome",
+   "Browsers"
+  ],
+  [
+   "firefox",
+   "Browsers"
+  ],
+  [
+   "postgresql",
+   "Databases"
+  ],
+  [
+   "mysql",
+   "Databases"
+  ],
+  [
+   "mariadb",
+   "Databases"
+  ],
+  [
+   "mongodb",
+   "Databases"
+  ],
+  [
+   "oracle-database",
+   "Databases"
+  ],
+  [
+   "redis",
+   "Databases"
+  ],
+  [
+   "elasticsearch",
+   "Databases"
+  ],
+  [
+   "php",
+   "Languages and runtimes"
+  ],
+  [
+   "python",
+   "Languages and runtimes"
+  ],
+  [
+   "nodejs",
+   "Languages and runtimes"
+  ],
+  [
+   "oracle-jdk",
+   "Languages and runtimes"
+  ],
+  [
+   "eclipse-temurin",
+   "Languages and runtimes"
+  ],
+  [
+   "amazon-corretto",
+   "Languages and runtimes"
+  ],
+  [
+   "microsoft-build-of-openjdk",
+   "Languages and runtimes"
+  ],
+  [
+   "go",
+   "Languages and runtimes"
+  ],
+  [
+   "ruby",
+   "Languages and runtimes"
+  ],
+  [
+   "rust",
+   "Languages and runtimes"
+  ],
+  [
+   "angular",
+   "Languages and runtimes"
+  ],
+  [
+   "apache-http-server",
+   "Web and infrastructure"
+  ],
+  [
+   "nginx",
+   "Web and infrastructure"
+  ],
+  [
+   "tomcat",
+   "Web and infrastructure"
+  ],
+  [
+   "kubernetes",
+   "Web and infrastructure"
+  ],
+  [
+   "docker-engine",
+   "Web and infrastructure"
+  ],
+  [
+   "wordpress",
+   "Web and infrastructure"
+  ],
+  [
+   "amazon-eks",
+   "Web and infrastructure"
+  ],
+  [
+   "aws-lambda",
+   "Web and infrastructure"
+  ],
+  [
+   "jira-software",
+   "Collaboration, dev tools and AI"
+  ],
+  [
+   "confluence",
+   "Collaboration, dev tools and AI"
+  ],
+  [
+   "bitbucket",
+   "Collaboration, dev tools and AI"
+  ],
+  [
+   "gitlab",
+   "Collaboration, dev tools and AI"
+  ],
+  [
+   "jenkins",
+   "Collaboration, dev tools and AI"
+  ],
+  [
+   "claude",
+   "Collaboration, dev tools and AI"
+  ],
+  [
+   "openai-api-models",
+   "Collaboration, dev tools and AI"
   ]
  ]
 }
