@@ -64,16 +64,39 @@ async function get(url) {
   }
 }
 
+function googleNewsUrl(bingUrl) {
+  const q = new URL(bingUrl).searchParams.get('q');
+  return q ? 'https://news.google.com/rss/search?q=' + encodeURIComponent(q + ' when:14d') + '&hl=en-GB&gl=GB&ceid=GB:en' : '';
+}
+
+// Google News puts the publisher at the end of the title ("Headline - Publisher").
+function splitPublisher(items) {
+  for (const i of items) {
+    const m = i.title.match(/^(.*) - ([^-]{2,60})$/);
+    if (m) { i.title = m[1]; i.src = m[2] + ' (via Google News)'; }
+    i.desc = '';
+  }
+  return items;
+}
+
 async function one([name, url, uks, kw]) {
+  let body = '';
   try {
-    const body = await get(url);
-    const items = parseFeed(body);
+    body = await get(url);
+    let items = parseFeed(body);
+    // Bing's RSS returns nothing for searches that use OR from GitHub's servers, so use Google News for the same search.
+    if (!items.length && /bing\.com\/news\/search/.test(url)) {
+      const g = googleNewsUrl(url);
+      if (g) { body = await get(g); items = splitPublisher(parseFeed(body)); console.log('  Bing empty, used Google News: ' + name + ' -> ' + items.length + ' items'); }
+    }
     const re = kw ? new RegExp(kw, 'i') : null;
     const kept = items.filter((i) => i.title && /^https?:\/\//.test(i.link) && (!re || re.test(i.title + ' ' + i.desc)));
-    if (!kept.length) console.log('  empty: ' + name + ' | parsed ' + items.length + ' items, kept 0 | reply started: ' + body.slice(0, 160).replace(/\s+/g, ' '));
+    if (!kept.length) console.log('  empty: ' + name + ' | parsed ' + items.length + ' items, kept 0');
     return { name, ok: true, uks, items: kept };
   } catch (e) {
-    return { name, ok: false, uks, err: String(e && e.message ? e.message : e).slice(0, 120), items: [] };
+    const err = String(e && e.message ? e.message : e).slice(0, 120);
+    if (/not a feed/.test(err)) console.log('  not a feed: ' + name + ' | reply started: ' + body.slice(0, 200).replace(/\s+/g, ' '));
+    return { name, ok: false, uks, err, items: [] };
   }
 }
 
