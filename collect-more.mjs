@@ -111,7 +111,7 @@ export function mergeIncidents(old, inc, nowMs) {
   const key = (x) => x.svc + '|' + x.name + '|' + x.start;
   const m = new Map(old.map((x) => [key(x), x]));
   for (const x of inc) m.set(key(x), { svc: x.svc, name: x.name, impact: x.impact, start: x.start, end: x.end || null, ongoing: !!x.ongoing, url: x.url });
-  return [...m.values()].filter((x) => nowMs - new Date(x.start).getTime() <= 180 * DAY).sort((a, b) => new Date(b.start) - new Date(a.start));
+  return [...m.values()].filter((x) => nowMs - new Date(x.start).getTime() <= 400 * DAY).sort((a, b) => new Date(b.start) - new Date(a.start));
 }
 
 export function updateHistory(hist, day, rec) {
