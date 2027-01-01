@@ -122,7 +122,8 @@
   [
    "Ivanti Cloud status incidents",
    "https://status.ivanticloud.com/history.rss",
-   0
+   0,
+   "^(?![\\s\\S]*(scheduled event|maintenance))"
   ],
   [
    "Cisco security advisories (incl. Meraki)",
